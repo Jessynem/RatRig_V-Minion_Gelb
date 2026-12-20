@@ -128,7 +128,7 @@
             "temperature_sensor EBB36_v1.2",
             "temperature_sensor raspberry_pi"
           ],
-          "timestamp": "2026-12-20T19:12:32Z"
+          "timestamp": "2026-12-20T19:12:48Z"
         },
         "optional": []
       },
@@ -225,10 +225,10 @@
       "panel_widgets": {
         "home": {
           "default": {
-            "hash": "15ad4cd8cb957f2b",
-            "signature": "medium|12|8|||ams_is_tool_changer=0,ams_slot_count=0,filament_sensor_count=1,led_controllable=1|table=1"
+            "hash": "a46a393ef34e7b46",
+            "signature": "medium|8|12|portrait||ams_slot_count=0,filament_sensor_count=1,led_controllable=1|table=1"
           },
-          "grid": "12x8",
+          "grid": "8x12",
           "main_page_index": 0,
           "next_page_id": 1,
           "pages": [
@@ -252,19 +252,27 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 8,
+                  "col": 6,
                   "colspan": 2,
                   "enabled": true,
                   "id": "fan_stack",
-                  "row": 0,
+                  "row": 2,
                   "rowspan": 2
                 },
                 {
-                  "col": 10,
+                  "col": 6,
                   "colspan": 2,
                   "enabled": true,
                   "id": "notifications",
                   "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 0,
+                  "colspan": 8,
+                  "enabled": true,
+                  "id": "tips",
+                  "row": 4,
                   "rowspan": 2
                 },
                 {
@@ -275,47 +283,39 @@
                   },
                   "enabled": true,
                   "id": "print_status",
-                  "row": 4,
+                  "row": 6,
                   "rowspan": 4
                 },
                 {
-                  "col": 8,
+                  "col": 0,
                   "colspan": 4,
                   "enabled": true,
                   "id": "temp_graph",
-                  "row": 2,
-                  "rowspan": 6
-                },
-                {
-                  "col": 6,
-                  "colspan": 2,
-                  "enabled": true,
-                  "id": "filament",
-                  "row": 2,
+                  "row": 10,
                   "rowspan": 2
                 },
                 {
                   "col": 4,
                   "colspan": 2,
                   "enabled": true,
-                  "id": "led",
-                  "row": 2,
+                  "id": "filament",
+                  "row": 10,
                   "rowspan": 2
-                },
-                {
-                  "col": -1,
-                  "colspan": 8,
-                  "enabled": false,
-                  "id": "tips",
-                  "row": -1,
-                  "rowspan": 4
                 },
                 {
                   "col": 6,
                   "colspan": 2,
                   "enabled": true,
+                  "id": "led",
+                  "row": 10,
+                  "rowspan": 2
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
                   "id": "bed_temperature",
-                  "row": 0,
+                  "row": 2,
                   "rowspan": 2
                 }
               ]
