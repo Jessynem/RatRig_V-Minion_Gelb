@@ -370,6 +370,17 @@
                   "id": "bed_temperature",
                   "row": -1,
                   "rowspan": 2
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "config": {
+                    "fan": "fan"
+                  },
+                  "enabled": true,
+                  "id": "fan:1",
+                  "row": 0,
+                  "rowspan": 2
                 }
               ]
             }
