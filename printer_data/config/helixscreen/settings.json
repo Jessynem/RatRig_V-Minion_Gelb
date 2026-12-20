@@ -327,6 +327,14 @@
                   "col": 0,
                   "colspan": 4,
                   "enabled": true,
+                  "id": "control_buttons",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 0,
+                  "colspan": 4,
+                  "enabled": true,
                   "id": "toolhead",
                   "row": 8,
                   "rowspan": 4
