@@ -60,6 +60,9 @@
   },
   "printers": {
     "default": {
+      "appearance": {
+        "toolhead_style": 0
+      },
       "bed_occupancy": {
         "last_occupied": "{\"filename\":\"Wall-mountedcan-holder-54mm_-_High Speed PLA_55m40s.gcode\",\"job_id\":\"000021\",\"object_height\":50.0508,\"start_time\":1792454605.044289}"
       },
