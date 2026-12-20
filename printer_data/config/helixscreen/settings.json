@@ -80,6 +80,9 @@
         "hotend": "heater_fan toolhead_cooling_fan",
         "part": "fan"
       },
+      "filament": {
+        "auto_open_editor": true
+      },
       "filament_sensors": {
         "master_enabled": true,
         "sensors": [
