@@ -324,6 +324,14 @@
                   "rowspan": 2
                 },
                 {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "nozzle_temps",
+                  "row": 0,
+                  "rowspan": 4
+                },
+                {
                   "col": 0,
                   "colspan": 4,
                   "enabled": true,
