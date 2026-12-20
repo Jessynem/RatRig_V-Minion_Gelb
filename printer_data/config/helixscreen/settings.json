@@ -90,6 +90,7 @@
           "label": "Unload"
         }
       },
+      "enclosure_style": 2,
       "extra_sensors": {},
       "fans": {
         "chamber": "",
