@@ -21,7 +21,8 @@
     "gpu_blur_blocked": false,
     "rotate": 90,
     "rotation_probed": true,
-    "sleep_sec": 3600
+    "sleep_sec": 3600,
+    "ui_scale_percent": 0
   },
   "gcode_viewer": {
     "tube_sides": 4
