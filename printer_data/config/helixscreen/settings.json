@@ -335,6 +335,7 @@
           ]
         }
       },
+      "printer_image": "shipped:ratrig-vminion",
       "printer_name": "RatRig V-Minion",
       "temp_sensors": {
         "bed": "heater_bed",
