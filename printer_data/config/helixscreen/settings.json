@@ -265,11 +265,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 6,
+                  "col": -1,
                   "colspan": 2,
-                  "enabled": true,
+                  "enabled": false,
                   "id": "fan_stack",
-                  "row": 2,
+                  "row": -1,
                   "rowspan": 2
                 },
                 {
@@ -324,11 +324,19 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 4,
-                  "colspan": 2,
+                  "col": 0,
+                  "colspan": 4,
                   "enabled": true,
+                  "id": "toolhead",
+                  "row": 8,
+                  "rowspan": 4
+                },
+                {
+                  "col": -1,
+                  "colspan": 2,
+                  "enabled": false,
                   "id": "bed_temperature",
-                  "row": 2,
+                  "row": -1,
                   "rowspan": 2
                 }
               ]
