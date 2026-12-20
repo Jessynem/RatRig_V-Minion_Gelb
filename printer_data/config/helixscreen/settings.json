@@ -80,6 +80,18 @@
         "hotend": "heater_fan toolhead_cooling_fan",
         "part": "fan"
       },
+      "filament_sensors": {
+        "master_enabled": true,
+        "sensors": [
+          {
+            "enabled": true,
+            "klipper_name": "filament_switch_sensor toolhead_filament_sensor_t0",
+            "role": "runout",
+            "role_user_set": true,
+            "type": "switch"
+          }
+        ]
+      },
       "hardware": {
         "expected": [],
         "last_snapshot": {
