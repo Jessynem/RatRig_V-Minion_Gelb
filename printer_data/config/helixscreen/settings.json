@@ -102,7 +102,7 @@
             "temperature_sensor EBB36_v1.2",
             "temperature_sensor raspberry_pi"
           ],
-          "timestamp": "2026-12-20T19:09:59Z"
+          "timestamp": "2026-12-20T19:11:07Z"
         },
         "optional": []
       },
@@ -110,6 +110,7 @@
         "bed": "heater_bed",
         "hotend": "extruder"
       },
+      "hostname": "RatRig",
       "leds": {
         "auto_paired_bases": [
           "_LED",
