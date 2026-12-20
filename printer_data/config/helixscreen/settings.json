@@ -21,7 +21,7 @@
     "gpu_blur_blocked": false,
     "rotate": 90,
     "rotation_probed": true,
-    "screensaver_type": "pipes",
+    "screensaver_type": "off",
     "sleep_sec": 600,
     "ui_scale_percent": 0
   },
