@@ -32,15 +32,17 @@
   },
   "input": {
     "calibration": {
-      "a": 1.0,
-      "b": 0.0,
-      "c": 0.0,
-      "d": 0.0,
-      "e": 1.0,
-      "f": 0.0,
-      "valid": false
+      "a": 1.0402476787567139,
+      "b": 0.0033995022531598806,
+      "c": -13.857828140258789,
+      "d": -0.0,
+      "e": 1.0108932256698608,
+      "f": -5.786489009857178,
+      "rotation": 90,
+      "valid": true
     },
-    "long_press_time": 500,
+    "debug_touches": true,
+    "long_press_time": 701,
     "scroll_limit": 10,
     "scroll_throw": 25,
     "touch_device": "",
