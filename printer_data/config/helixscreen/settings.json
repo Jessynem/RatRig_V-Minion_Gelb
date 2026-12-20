@@ -39,8 +39,14 @@
     }
   },
   "log_path": "/tmp/helixscreen.log",
+  "motion": {
+    "jog_mode": 1
+  },
   "printers": {
     "default": {
+      "bed_occupancy": {
+        "last_occupied": "{\"filename\":\"Wall-mountedcan-holder-54mm_-_High Speed PLA_55m40s.gcode\",\"job_id\":\"000021\",\"object_height\":50.0508,\"start_time\":1792454605.044289}"
+      },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
         "load_filament": {
@@ -64,12 +70,33 @@
       "fans": {
         "chamber": "",
         "exhaust": "",
-        "hotend": "heater_fan hotend_fan",
+        "hotend": "heater_fan toolhead_cooling_fan",
         "part": "fan"
       },
       "hardware": {
         "expected": [],
-        "last_snapshot": {},
+        "last_snapshot": {
+          "fans": [
+            "fan",
+            "heater_fan toolhead_cooling_fan",
+            "controller_fan controller_fan",
+            "controller_fan steppers"
+          ],
+          "filament_sensors": [
+            "filament_switch_sensor toolhead_filament_sensor_t0"
+          ],
+          "heaters": [
+            "heater_bed",
+            "extruder"
+          ],
+          "leds": [],
+          "sensors": [
+            "temperature_sensor SKR_Mini_E3_V3.0",
+            "temperature_sensor EBB36_v1.2",
+            "temperature_sensor raspberry_pi"
+          ],
+          "timestamp": "2026-12-20T19:09:59Z"
+        },
         "optional": []
       },
       "heaters": {
@@ -77,8 +104,73 @@
         "hotend": "extruder"
       },
       "leds": {
+        "auto_paired_bases": [
+          "_LED",
+          "_LED_CHAMBER_FILTER",
+          "_LED_VAOC"
+        ],
+        "color_presets": [
+          "#FF4444",
+          "#FF6B35",
+          "#66BB6A",
+          "#00BCD4",
+          "#2962FF",
+          "#9C27B0",
+          "#FF4081"
+        ],
+        "last_brightness": 100,
+        "last_color": "#FFFFFF",
+        "last_white": 0.0,
+        "led_on_at_start": false,
+        "macro_devices": [
+          {
+            "name": "LED Chamber Filter",
+            "off_macro": "_LED_CHAMBER_FILTER_OFF",
+            "on_macro": "_LED_CHAMBER_FILTER_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          },
+          {
+            "name": "LED Vaoc",
+            "off_macro": "_LED_VAOC_OFF",
+            "on_macro": "_LED_VAOC_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          },
+          {
+            "name": "LED",
+            "off_macro": "_LED_OFF",
+            "on_macro": "_LED_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          }
+        ],
         "selected": [],
+        "startup_brightness": 80,
         "strip": ""
+      },
+      "maintenance": {
+        "meters": {
+          "filter": {
+            "interval_h": 200,
+            "notified": false,
+            "used_h": 0.0
+          },
+          "nozzle": {
+            "interval_h": 500,
+            "notified": false,
+            "used_h": 0.0
+          },
+          "rails": {
+            "interval_h": 300,
+            "notified": false,
+            "used_h": 0.0
+          }
+        },
+        "total_h": 0.0
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -96,13 +188,16 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "printer_name": "RatRig V-Minion",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
-      }
+      },
+      "type": "RatRig V-Minion"
     },
     "show_printer_switcher": false
   },
+  "telemetry_enabled": false,
   "theme": {
     "preset": 0
   }
