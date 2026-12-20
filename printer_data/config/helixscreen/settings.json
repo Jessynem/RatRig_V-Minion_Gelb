@@ -23,6 +23,7 @@
     "rotation_probed": true,
     "screensaver_type": "off",
     "sleep_sec": 600,
+    "theme": "helixscreen",
     "ui_scale_percent": 0
   },
   "gcode_viewer": {
