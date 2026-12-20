@@ -340,6 +340,14 @@
                   "rowspan": 4
                 },
                 {
+                  "col": 4,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "print_stats",
+                  "row": 8,
+                  "rowspan": 4
+                },
+                {
                   "col": -1,
                   "colspan": 2,
                   "enabled": false,
