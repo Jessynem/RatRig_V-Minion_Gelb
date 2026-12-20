@@ -308,11 +308,14 @@
                   "rowspan": 2
                 },
                 {
-                  "col": -1,
+                  "col": 0,
                   "colspan": 2,
-                  "enabled": false,
+                  "config": {
+                    "source": "toolhead"
+                  },
+                  "enabled": true,
                   "id": "filament",
-                  "row": -1,
+                  "row": 2,
                   "rowspan": 2
                 },
                 {
