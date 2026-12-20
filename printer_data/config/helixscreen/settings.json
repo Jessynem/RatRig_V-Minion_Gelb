@@ -19,6 +19,8 @@
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
+    "rotate": 90,
+    "rotation_probed": true,
     "sleep_sec": 3600
   },
   "gcode_viewer": {
