@@ -337,5 +337,9 @@
   "theme": {
     "preset": 0
   },
+  "tour": {
+    "completed": true,
+    "last_seen_version": 2
+  },
   "wizard_completed": true
 }
