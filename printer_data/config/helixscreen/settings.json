@@ -311,7 +311,7 @@
                   "col": 0,
                   "colspan": 2,
                   "config": {
-                    "source": "toolhead"
+                    "source": "runout"
                   },
                   "enabled": true,
                   "id": "filament",
