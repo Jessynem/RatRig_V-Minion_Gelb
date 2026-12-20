@@ -45,7 +45,7 @@
     "debug_touches": true,
     "keypad_layout": 1,
     "long_press_time": 996,
-    "scroll_guard": true,
+    "scroll_guard": false,
     "scroll_limit": 10,
     "scroll_throw": 25,
     "touch_device": "",
