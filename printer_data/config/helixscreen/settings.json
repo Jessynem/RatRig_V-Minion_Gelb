@@ -329,7 +329,7 @@
                   "enabled": true,
                   "id": "nozzle_temps",
                   "row": 0,
-                  "rowspan": 4
+                  "rowspan": 2
                 },
                 {
                   "col": 0,
@@ -356,11 +356,11 @@
                   "rowspan": 4
                 },
                 {
-                  "col": -1,
+                  "col": 6,
                   "colspan": 2,
-                  "enabled": false,
+                  "enabled": true,
                   "id": "bed_temperature",
-                  "row": -1,
+                  "row": 0,
                   "rowspan": 2
                 }
               ]
