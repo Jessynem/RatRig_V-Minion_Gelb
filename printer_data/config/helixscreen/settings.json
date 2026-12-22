@@ -411,5 +411,8 @@
     "completed": true,
     "last_seen_version": 2
   },
+  "update": {
+    "dismissed_version": "1.1.5"
+  },
   "wizard_completed": true
 }
