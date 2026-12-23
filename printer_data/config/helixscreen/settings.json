@@ -139,6 +139,16 @@
         "timestamp": 1797997849,
         "total": 20,
         "window": 1
+      },
+      {
+        "heating": 0,
+        "phases": {
+          "PURGING": 16
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797998096,
+        "total": 17,
+        "window": 1
       }
     ]
   },
@@ -149,7 +159,7 @@
       },
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"000021\",\"object_height\":0.0,\"start_time\":1792454605.044289}",
-        "last_occupied": "{\"filename\":\"christmas-decor-scene_-_High Speed PLA_1h45m.gcode\",\"job_id\":\"00002A\",\"object_height\":0.0,\"start_time\":1797997829.6170907}",
+        "last_occupied": "{\"filename\":\"christmas-decor-scene_-_High Speed PLA_1h45m.gcode\",\"job_id\":\"00002B\",\"object_height\":0.0,\"start_time\":1797998078.279136}",
         "outlines": "{\"filename\":\"christmas-decor-scene_-_High Speed PLA_1h45m.gcode\",\"objects\":[[[27.5,52.0],[29.5,50.0],[150.5,50.0],[152.5,52.0],[152.5,128.0],[150.5,130.0],[29.5,130.0],[27.5,128.0],[27.5,52.0]]]}"
       },
       "default_macros": {
@@ -285,20 +295,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 1.54722222222237
+            "used_h": 1.6633333333334992
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 1.54722222222237
+            "used_h": 1.6633333333334992
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 1.54722222222237
+            "used_h": 1.6633333333334992
           }
         },
-        "total_h": 1.54722222222237
+        "total_h": 1.6633333333334992
       },
       "moonraker_api_key": false,
       "moonraker_host": "10.0.50.53",
